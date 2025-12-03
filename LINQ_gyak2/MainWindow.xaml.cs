@@ -23,6 +23,7 @@ namespace LINQ_gyak2
         public MainWindow()
         {
             InitializeComponent();
+            MainWindow.Navigate(new BlogRegister());
         }
     }
 }
